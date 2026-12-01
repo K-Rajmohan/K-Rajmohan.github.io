@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kishor</title>
+  <meta name="description" content="Kishor studies physics and mathematics at UC Berkeley, focusing on plasma physics.">
+  <meta name="theme-color" content="#000000">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header wrap">
+    <a class="site-name" href="./">Kishor</a>
+    <nav class="site-nav" aria-label="Main">
+      <ul>
+        <li><a href="./" aria-current="page">Home</a></li>
+        <li><a href="projects.html">Projects</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <figure class="figure wrap">
+      <canvas id="field" role="img" aria-label="Animated diagram of a tilted magnetic dipole: field lines loop from pole to pole and glowing charged particles bounce back and forth along them."></canvas>
+      <figcaption>
+        Fig. 1. Dipole field lines, <em>r</em> = <em>L</em> sin²<em>θ</em>, with trapped charged particles
+        bouncing between their mirror points. Bounce period grows with <em>L</em>.
+      </figcaption>
+    </figure>
+
+    <section class="intro wrap" aria-label="Introduction">
+      <h1>Kishor</h1>
+      <p>
+        I study physics and mathematics at UC Berkeley, with a minor in nuclear engineering.
+        My focus is plasma physics, especially the plasmas of the Sun and the space around it.
+      </p>
+    </section>
+
+    <div class="wrap">
+      <section class="block" aria-labelledby="now-h">
+        <h2 id="now-h">Now</h2>
+        <ul class="now">
+          <li>Running a heliophysics journal club, reading through foundational papers and recent results side by side.</li>
+          <li>Writing for <a href="projects.html#physics">HelioHub</a>, an online community for students interested in heliophysics, and working on its ButterflAI project.</li>
+          <li>Researching how charged exhaust detaches from the magnetic nozzle of a nuclear rocket, with a team in a nuclear innovation competition.</li>
+        </ul>
+      </section>
+
+      <section class="block" aria-labelledby="contact-h">
+        <h2 id="contact-h">Contact</h2>
+        <!-- Replace the placeholder addresses below with your own. -->
+        <ul class="contact">
+          <li><span>Email</span> <a href="mailto:you@berkeley.edu">you@berkeley.edu</a></li>
+          <li><span>GitHub</span> <a href="https://github.com/">github.com/your-username</a></li>
+        </ul>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer wrap">
+    <div>
+      <span>© 2026 Kishor</span>
+      <span>Berkeley, California</span>
+    </div>
+  </footer>
+
+  <script src="plasma.js"></script>
+</body>
+</html>
