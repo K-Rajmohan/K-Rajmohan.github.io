@@ -242,6 +242,7 @@ a:hover { text-decoration-color: var(--pink); }
   max-width: var(--measure);
 }
 .now li:last-child { padding-bottom: 0; }
+.block .now { margin-bottom: 1em; }
 .now li::before {
   content: "";
   position: absolute;
